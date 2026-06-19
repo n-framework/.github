@@ -8,7 +8,7 @@ NFramework removes the runtime bloat, reflection-heavy startup, vendor lock-in, 
 
 ---
 
-## Why NFramework
+## 🤔 Why NFramework
 
 Teams building modern microservices keep hitting the same walls:
 
@@ -23,7 +23,7 @@ NFramework answers these with a unified CLI, compile-time code generation, stric
 
 ---
 
-## Product Principles
+## 🧭 Product Principles
 
 1. **Clean Architecture & Clean Code by Default** — Layer boundaries, dependency direction, explicit result types, and generated structure reinforce separation of concerns without manual discipline.
 2. **Pure Core** — Domain and application layers never depend on persistence, messaging, or HTTP libraries directly.
@@ -35,7 +35,7 @@ NFramework answers these with a unified CLI, compile-time code generation, stric
 
 ---
 
-## The `nfw` CLI
+## ⚡ The `nfw` CLI
 
 A single CLI-driven workflow for creating and evolving NFramework workspaces and services, with both interactive and non-interactive modes.
 
@@ -54,7 +54,7 @@ Generation supports opt-in feature settings for **caching, logging, transaction,
 
 ---
 
-## What's in the Box (.NET Beta)
+## 📦 What's in the Box (.NET Beta)
 
 | Area                   | What you get                                                                                                                      |
 | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
@@ -71,7 +71,7 @@ Generation supports opt-in feature settings for **caching, logging, transaction,
 
 ---
 
-## Roadmap at a Glance
+## 🗺️ Roadmap at a Glance
 
 **In scope for beta** — .NET-first, execution-focused:
 CLI + TUI, source-generated DI & routes, framework-native CQRS, topic abstractions with adapters, single-command build & test, quickstart docs.
@@ -89,7 +89,7 @@ Delivery sequencing lives in the per-repository roadmap.
 
 ---
 
-## Success Targets
+## 🎯 Success Targets
 
 - A generated "hello world" .NET service builds with **0** AOT / trimming warnings.
 - A standard service **cold-starts in < 50 ms** under benchmark conditions.
@@ -99,7 +99,7 @@ Delivery sequencing lives in the per-repository roadmap.
 
 ---
 
-## Non-Goals
+## 🚫 Non-Goals
 
 - ASP.NET MVC / controller-based scaffolding
 - Runtime-reflection fallbacks for compile-time features
